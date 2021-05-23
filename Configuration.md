@@ -40,3 +40,17 @@
                 amount: 3
               vip2:
                 amount: 6
+      hook:
+        discordsrv:
+          announce:
+            enabled: true
+            vote:
+              required: 95
+            mention:
+              enabled: true
+            embed:
+              enabled: true
+              color: '#FFD700'
+              avatar:
+                name: MHF_CHEST
+                uuid: 73d4e068-3a6d-4c8b-8f85-3323546955c4

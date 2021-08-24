@@ -43,7 +43,7 @@
         vote:
           enabled: true
           command:
-          - cakebox give %player% mystery 1
+          - give %player% DIAMOND_SWORD 1
       hook:
         discordsrv:
           announce:

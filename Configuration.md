@@ -40,10 +40,10 @@
                 amount: 3
               vip2:
                 amount: 6
-        vote:
-          enabled: true
-          command:
-          - give %player% DIAMOND_SWORD 1
+          vote:
+            enabled: true
+            command:
+            - give %player% DIAMOND_SWORD 1
       hook:
         discordsrv:
           announce:

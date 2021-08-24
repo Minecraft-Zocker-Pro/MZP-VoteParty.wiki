@@ -40,6 +40,10 @@
                 amount: 3
               vip2:
                 amount: 6
+        vote:
+          enabled: true
+          command:
+          - cakebox give %player% mystery 1
       hook:
         discordsrv:
           announce:
